@@ -1,21 +1,3 @@
-## Description:
-
-* MyDiamond is a powerful and user-friendly Minecraft (Spigot/Paper) plugin that allows server administrators to manage players' diamond balances. It supports SQLite storage, automatic reminders for available diamonds, and update checks from SpigotMC.
-
-## Plugin Features:
-
-✅ Give and take diamonds – Admins can add or remove diamonds from players using /mydiamond give/take
-
-✅ Balance check – Players and admins can check the number of diamonds they have (/mydiamond see)
-
-✅ Automatic reminders – Players will be notified if they have unclaimed diamonds
-
-✅ SQLite storage – Reliable data storage, even after server restarts
-
-✅ Multilingual support – Localization in multiple languages (default ru_RU)
-
-✅ Automatic update checks – Notifies the admin in the console when a new version is available
-
 ## Commands & Permissions:
 
 * /mydiamond collect OR /mydiamond - Give diamonds to inventory
@@ -76,4 +58,54 @@ cd MyDiamond/
 
 You can find the output jars in the `loader/build/libs` or `build/libs` directories.
 
+## en_US.yml
 
+``` yml
+messages:
+  command_usage: "&eIts use: /mydiamond <see|give|take|reload> [player] [quantity]"
+  reload_success: "&aConfiguration and localization have been reloaded!"
+  no_permission: "&cYou do not have the rights to execute this command!"
+  console_player: "&cThis command can only be used by the player!"
+
+  invalid_amount: "&cEnter a valid number greater than 0!"
+  invalid_number: "&cError: enter the correct number!"
+
+  diamonds_balance: "&aPlayer %player% %amount% diamonds"
+  give_success: "&aYou gave %amount% diamonds to player %player%"
+  take_success: "&aYou took %amount% diamonds from player %player%"
+
+  reminder: "&eYou have diamonds! Use /mydiamond to check the balance!"
+  diamond_received: "&aYou got diamonds!"
+  no_diamonds: "&cYou don't have any diamonds!"
+  collect_success: "&aYou got diamonds!"
+update:
+  available: "An update is available! Current version: %current%, new version: %latest%"
+  download: "You can download it here: https://www.spigotmc.org/resources/%resource_id %"
+  up_to_date: "You have the latest version installed!"
+  error: "Update verification error: %error%"
+```
+## ru_RU.yml
+``` yml
+messages:
+  command_usage: "&eИспользование: /mydiamond <see|give|take|reload> [игрок] [количество]"
+  reload_success: "&aКонфигурация и локализация перезагружены!"
+  no_permission: "&cУ вас нет прав на выполнение этой команды!"
+  console_player: "&cЭту команду может использовать только игрок!"
+
+  invalid_amount: "&cВведите корректное число больше 0!"
+  invalid_number: "&cОшибка: укажите правильное число!"
+
+  diamonds_balance: "&aУ игрока %player% %amount% алмазов"
+  give_success: "&aВы выдали %amount% алмазов игроку %player%"
+  take_success: "&aВы забрали %amount% алмазов у игрока %player%"
+
+  reminder: "&eУ вас есть алмазы! Используйте /mydiamond, чтобы проверить баланс!"
+  diamond_received: "&aВы получили алмазы!"
+  no_diamonds: "&cУ вас нет алмазов!"
+  collect_success: "&aВы получили алмазы!"
+update:
+  available: "Доступно обновление! Текущая версия: %current%, новая версия: %latest%"
+  download: "Скачать можно здесь: https://www.spigotmc.org/resources/%resource_id%"
+  up_to_date: "У вас установлена последняя версия!"
+  error: "Ошибка проверки обновлений: %error%"
+```
